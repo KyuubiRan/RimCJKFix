@@ -44,6 +44,11 @@ namespace CJKFix
 
         internal static void Apply()
         {
+            if (Application.platform != RuntimePlatform.OSXPlayer)
+            {
+                return;
+            }
+
             PatchSkin(GUI.skin);
             PatchStyle(Text.CurFontStyle);
 
