@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>CJK Fix</name>
-  <author>kitsune</author>
+  <name>(macOS) CJK Fix</name>
+  <author>KyuubiRan</author>
   <packageId>io.github.kyuubiran.cjkfix</packageId>
   <modVersion>1.0.0</modVersion>
   <supportedVersions>
@@ -18,5 +18,5 @@
     <li>brrainz.harmony</li>
     <li>Ludeon.RimWorld</li>
   </forceLoadAfter>
-  <description>修复 RimWorld 在 macOS 简体中文环境下优先使用日文字形的问题，让中文字体在 CJK 字体回退顺序中优先显示。</description>
+  <description>修复 macOS 简体中文环境下优先使用日文字形的问题</description>
 </ModMetaData>
